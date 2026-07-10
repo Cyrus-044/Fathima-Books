@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fathima Books.com</title>
+    <!-- Using Google Fonts for a premium minimalist look -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- BLACK & WHITE THEME --- */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --border-color: #000000;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 5%;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 600;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 8rem 2rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            font-weight: 300;
+            max-width: 500px;
+            margin: 0 auto;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Book Grid Container */
+        .shop-container {
+            padding: 5rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 12rem;
+        }
+
+        /* Individual Book Card */
+        .book-card {
+            display: flex;
+            flex-direction: column;
+            border: 1px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        /* Grayscale Images to maintain the theme */
+        .book-image {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border: 2px solid var(--border-color);
+            margin-bottom: 1.5rem;
+            filter: grayscale(100%); 
+            transition: filter 0.4s ease;
+        }
+
+        .book-card:hover .book-image {
+            filter: grayscale(0%); /* Reveals book cover color when hovered */
+        }
+
+        .book-info {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .book-title {
+            font-size: 1.6rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .book-author {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+        }
+
+        .book-price {
+            font-size: 1.2rem;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        /* WhatsApp Button */
+        .wa-btn {
+            background-color: var(--text-color);
+            color: var(--bg-color);
+            border: 2px solid var(--border-color);
+            padding: 1rem;
+            text-align: center;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .wa-btn:hover {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        .wa-icon {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem;
+            border-top: 2px solid var(--border-color);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero { padding: 4rem 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div><img src="https://scontent.fcmb1-2.fna.fbcdn.net/v/t39.30808-6/724914397_1526300716174333_7853259898239693546_n.jpg?stp=dst-jpg_tt6&cstp=mx1024x1024&ctp=s1024x1024&_nc_cat=110&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHsWGFJGkfymrdGGyDqzoDt7HqjoyfhO3jseqOjJ-E7ePpcZnmvP22uwuuQWoFES98&_nc_ohc=VwK6EFjF3jIQ7kNvwF_zRlB&_nc_oc=Adr7clpkEZOK_DWbZea_pMxrte6T5OafLTkyU-wADwTJPZKyFKtHumt1buURa1-RZV7G-XTalxkZj6oGO6Xyx8--&_nc_zt=23&_nc_ht=scontent.fcmb1-2.fna&_nc_gid=PNMQcpM1MFrA1Yf3hxAxgA&_nc_ss=7b2a8&oh=00_AQChEHM56veyyORNgTn16pHYVcviGi3S89P84J6iXWRMrw&oe=6A5415EC" class="logo" width="50px"></div>
+        <div style="text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">Island Wide Shipping <br> <i>+94 77 080 7787</i> </div>
+    </header>
+
+    <section class="hero">
+        <h1>Fathima Books</h1>
+        <p>Choose the Book and order via whatsApp.</p>
+    </section>
+
+    <section class="shop-container">
+        <!-- The JavaScript below will inject the books into this grid -->
+        <div class="grid" id="book-grid"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Fathima Books. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // --- 1. SETUP YOUR WHATSAPP NUMBER HERE ---
+        // Include your country code without the '+' sign (e.g., +94 77 080 7787)
+        const myWhatsAppNumber = "+94770807787"; 
+
+        // --- 2. ADD YOUR BOOKS HERE ---
+        const books = [
+            {
+                title: "ஸூஃபிக் கோட்பாடுகள்",
+                author:"AL-Kushairi",
+                price: "Rs.3440",
+                image: "https://www.seermai.com/admin/docs/products/full/sufi-kotpaadugal_FrontImage_372.jpg"
+            },
+            {
+                title: "இஸ்லாமியக் கண்ணோட்டத்தில் பெண்ணியம்",
+                author: "Daniel Haqiqatjou",
+                price: "Rs.500",
+                image: "https://www.seermai.com/admin/docs/products/full/islamiya-kannottatthil-penniyam_FrontImage_755.jpg"
+            },
+            {
+                title: "The Meccan Shawl (மக்கத்துச் சால்வை)",
+                author: "S. L. M. Hanifa (Author), Fasmila Raviraj (Editor, Translator), N. Asokan (Translator), S. Sivasegaram (Translator) ",
+                price: "Rs.1000",
+                image: "https://m.media-amazon.com/images/I/71ABFv+UqgL._SY522_.jpg?q=80&w=800&auto=format&fit=crop"
+            }
+        ];
+
+        // --- 3. RENDERING ENGINE ---
+        const gridElement = document.getElementById('book-grid');
+
+        // Function to create the WhatsApp link format
+        function orderViaWhatsApp(title, price) {
+            const message = `Hello! I would like to order the book: "${title}" for ${price}. Is it still in stock?`;
+            // Encodes the message so it works safely in a URL
+            const url = `https://wa.me/${myWhatsAppNumber}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        // Generate the HTML for each book
+        books.forEach(book => {
+            const card = document.createElement('div');
+            card.className = 'book-card';
+            
+            // Note: SVG is the official WhatsApp icon rendered purely in code
+            card.innerHTML = `
+                <img src="${book.image}" alt="${book.title}" class="book-image">
+                <div class="book-info">
+                    <h2 class="book-title">${book.title}</h2>
+                    <p class="book-author">${book.author}</p>
+                    <p class="book-price">${book.price}</p>
+                    <button class="wa-btn" onclick="orderViaWhatsApp('${book.title}', '${book.price}')">
+                        <svg class="wa-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.885-9.885 9.885m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+                        </svg>
+                        Order via WhatsApp
+                    </button>
+                </div>
+            `;
+            gridElement.appendChild(card);
+        });
+    </script>
+</body>
+</html>
